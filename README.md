@@ -4,7 +4,7 @@ The viceroy of Naples writes that he sees no way to relieve Orbetello until the 
 
 **Read: 68 of 68 cipher words (100%).** The [Spanish reading](reading_es.md) and [English translation](translation_en.md) include the clear prose and mark its remaining uncertainties. The [transcription](transcription.txt) covers the nine cipher lines across frames 152–153, with their clear context. The [literal decryption](decryption.txt), [key](key.json) and [word ledger](words.tsv) make the result checkable before editorial interpretation.
 
-**Zenodo DOI:** pending.
+**Zenodo DOI:** [10.5281/zenodo.24965253](https://doi.org/10.5281/zenodo.24965253) (all versions; v1.0.0 is [10.5281/zenodo.24965254](https://doi.org/10.5281/zenodo.24965254)).
 
 ## Manuscript and method
 
